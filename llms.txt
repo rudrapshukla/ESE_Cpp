@@ -1,0 +1,26 @@
+# C++ Study Resources — Programming for Problem Solving (26IT101ESB)
+
+> Deduplicated, structured Markdown knowledge base for KIET B.Tech C++ (Units 1–5 + MSE 1 & MSE 2). Total: 20 files, ~605.2 KB (~154,925 tokens).
+
+## Files
+
+- [Unit 1: C++ Fundamentals — Question Bank (MCQs & Coding)](01_Unit_1_Fundamentals/unit1_question_bank_mcq_and_coding.md): topics=[cpp-basics, iostream, data-types, operators, conditionals, loops] (~15,197 tokens)
+- [Unit 2: Arrays & Pointers — Desirable C++ Programs](02_Unit_2_Arrays_and_Pointers/unit2_desirable_programs.md): topics=[arrays, matrices, pointers, dynamic-memory-allocation, desirable-programs] (~2,518 tokens)
+- [Unit 2: Arrays & Pointers — Essential C++ Programs](02_Unit_2_Arrays_and_Pointers/unit2_essential_programs.md): topics=[arrays, matrices, pointers, essential-programs] (~3,085 tokens)
+- [Unit 2: Arrays & Pointers — Question Bank (MCQs & Coding)](02_Unit_2_Arrays_and_Pointers/unit2_question_bank_mcq_and_coding.md): topics=[arrays, 2d-arrays, matrices, pointers, pointer-arithmetic, dynamic-memory-allocation] (~21,774 tokens)
+- [Unit 3: Functions & Recursion — Desirable C++ Programs](03_Unit_3_Functions_and_Recursion/unit3_desirable_programs.md): topics=[functions, recursion, tower-of-hanoi, searching, sorting, desirable-programs] (~1,388 tokens)
+- [Unit 3: Functions & Recursion — Essential C++ Programs](03_Unit_3_Functions_and_Recursion/unit3_essential_programs.md): topics=[functions, recursion, essential-programs] (~2,522 tokens)
+- [Unit 3: Functions & Recursion — Question Bank (MCQs & Coding)](03_Unit_3_Functions_and_Recursion/unit3_question_bank_mcq_and_coding.md): topics=[functions, call-by-value, call-by-reference, recursion, function-overloading] (~12,518 tokens)
+- [Unit 4: Strings & Structures — Question Bank (MCQs & Coding)](04_Unit_4_Strings_and_Structures/unit4_question_bank_mcq_and_coding.md): topics=[strings, c-strings, std-string, structures, unions] (~16,976 tokens)
+- [Unit 4: Strings — Essential & Desirable C++ Programs](04_Unit_4_Strings_and_Structures/unit4_strings_essential_and_desirable_programs.md): topics=[strings, c-strings, anagrams, string-rotation, encryption, essential-and-desirable-programs] (~4,370 tokens)
+- [Unit 5: STL — Detailed Class Slides](05_Unit_5_STL/unit5_stl_class_slides_detailed.md): topics=[stl, vector, std-array, iterators, begin-end, rbegin-rend] (~5,189 tokens)
+- [Unit 5: Standard Template Library (STL) — Lecture Slides](05_Unit_5_STL/unit5_stl_lecture_slides.md): topics=[stl, containers, iterators, algorithms, vector, array] (~2,105 tokens)
+- [Unit 5: STL — Question Bank with Solutions (30 MCQs & 20 C++ Programs)](05_Unit_5_STL/unit5_stl_question_bank_with_solutions.md): topics=[stl, vector, std-array, iterators, algorithms, mcq, solved-programs] (~8,336 tokens)
+- [Unit 5: STL — Vector Algorithms Slides](05_Unit_5_STL/unit5_vector_algorithms_slides.md): topics=[stl, vector, sort, find, reverse, count, min-max] (~1,140 tokens)
+- [MSE 1 Retest / Makeup Question Paper (Dec 2026) — Unit 1 & Unit 2](06_Exams/MSE_1/mse1_retest_dec2026_question_paper.md): topics=[mse-1, retest, unit-1, unit-2, exam-paper] (~2,648 tokens)
+- [MSE 1 Question Paper (Sep 2026) — PPS using C++ (26IT101B)](06_Exams/MSE_1/mse1_sep2026_question_paper.md): topics=[mse-1, unit-1, unit-2, exam-paper] (~3,149 tokens)
+- [MSE 1 Question Paper (Set 3) — PPS using C++ (26IT101B)](06_Exams/MSE_1/mse1_set3_question_paper.md): topics=[mse-1, unit-1, unit-2, exam-paper] (~2,713 tokens)
+- [MSE 2 Question Paper (Nov 2026, SAP) — PPS using C++ (26IT101ESB)](06_Exams/MSE_2/mse2_nov2026_sap_question_paper.md): topics=[mse-2, sap, unit-2, unit-3, unit-4, exam-paper] (~3,696 tokens)
+- [MSE 2 Question Paper (Nov 2026, Set 1) — PPS using C++ (26IT101ESB)](06_Exams/MSE_2/mse2_nov2026_set1_question_paper.md): topics=[mse-2, unit-2, unit-3, unit-4, exam-paper] (~3,683 tokens)
+- [MSE 2 Question Paper (Nov 2026, Set 2) — PPS using C++ (26IT101ESB)](06_Exams/MSE_2/mse2_nov2026_set2_question_paper.md): topics=[mse-2, unit-2, unit-3, unit-4, exam-paper] (~3,799 tokens)
+- [MSE 2 — Deduplicated Practice Question Bank (Set 1 & Set 2 Combined)](06_Exams/MSE_2/mse2_practice_master_bank.md): topics=[mse-2, arrays, pointers, dynamic-memory-allocation, functions, recursion, strings, structures] (~38,112 tokens)

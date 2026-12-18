@@ -1,0 +1,6 @@
+# Local archive of original PDF/DOCX/PPTX files
+_originals/
+
+# macOS system files
+.DS_Store
+._*
